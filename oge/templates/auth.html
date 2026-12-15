@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+  <section class="panel narrow">
+    <div class="eyebrow">ПРЕПОДАВАТЕЛЮ
+    </div>
+    <h1>{{ 'Новая учётная запись' if register else 'Войти в кабинет' }}</h1>
+    <p>Кабинет хранит ваши тесты и результаты учеников.</p>
+    <form method="post">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <label>Логин
+        <input name="username" minlength="3" maxlength="40" required autocomplete="username">
+      </label>
+      <label>Пароль
+        <input type="password" name="password" minlength="8" maxlength="128" required autocomplete="{{ 'new-password' if register else 'current-password' }}">
+      </label>
+      <button>{{ 'Зарегистрироваться' if register else 'Войти' }}</button>
+    </form>
+    <p>
+      <a href="{{ url_for('login' if register else 'register') }}">{{ 'Уже есть учётная запись' if register else 'Создать учётную запись' }}</a>
+    </p>
+  </section>
+{% endblock %}

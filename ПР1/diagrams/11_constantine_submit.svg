@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760"><rect width="100%" height="100%" fill="white"/>
+<text x="550.0" y="32" font-family="Arial" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Карта Константайна · Проверка</text>
+<rect x="365" y="110" width="370" height="90" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="550.0" y="155.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">TestService.submit</text>
+<rect x="35" y="390" width="300" height="115" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="185.0" y="434.5" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Repository.get_attempt</text>
+<text x="185.0" y="460.5" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Загрузить попытку</text>
+<polyline points="550,200 550,285 185,285 185,390" fill="none" stroke="black" stroke-width="2" />
+<polyline points="210,315 210,380" fill="none" stroke="black" stroke-width="2" />
+<polygon points="210,380 217.0,369.0 203.0,369.0" fill="black" stroke="black" stroke-width="2"/>
+<ellipse cx="210.0" cy="311.0" rx="6.0" ry="6.0" fill="white" stroke="black" stroke-width="2"/>
+<text x="185" y="550" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">token → попытка</text>
+<rect x="400" y="390" width="300" height="115" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="550.0" y="434.5" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Grader.grade</text>
+<text x="550.0" y="460.5" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Оценить ответы</text>
+<polyline points="550,200 550,285 550,285 550,390" fill="none" stroke="black" stroke-width="2" />
+<polyline points="575,315 575,380" fill="none" stroke="black" stroke-width="2" />
+<polygon points="575,380 582.0,369.0 568.0,369.0" fill="black" stroke="black" stroke-width="2"/>
+<ellipse cx="575.0" cy="311.0" rx="6.0" ry="6.0" fill="white" stroke="black" stroke-width="2"/>
+<text x="550" y="550" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">tasks, answers → result</text>
+<rect x="765" y="390" width="300" height="115" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="915.0" y="434.5" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Repository.submit</text>
+<text x="915.0" y="460.5" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Зафиксировать итог</text>
+<polyline points="550,200 550,285 915,285 915,390" fill="none" stroke="black" stroke-width="2" />
+<polyline points="940,315 940,380" fill="none" stroke="black" stroke-width="2" />
+<polygon points="940,380 947.0,369.0 933.0,369.0" fill="black" stroke="black" stroke-width="2"/>
+<ellipse cx="940.0" cy="311.0" rx="6.0" ry="6.0" fill="white" stroke="black" stroke-width="2"/>
+<text x="915" y="550" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">token, result → changed</text>
+<polygon points="550,303 562,315 550,327 538,315" fill="white" stroke="black" stroke-width="2"/>
+<polygon points="915,303 927,315 915,327 903,315" fill="white" stroke="black" stroke-width="2"/>
+<text x="800" y="225" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Выбор по state</text>
+<polyline points="990,380 990,320" fill="none" stroke="black" stroke-width="2" />
+<polygon points="990,320 983.0,331.0 997.0,331.0" fill="black" stroke="black" stroke-width="2"/>
+<ellipse cx="990.0" cy="380.0" rx="6.0" ry="6.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="550" y="650" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">При submitted возвратить сохранённый результат без повторной оценки.</text>
+<text x="550" y="677" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">○ Данные; ● управление; ромб обозначает условный вызов.</text>
+</svg>

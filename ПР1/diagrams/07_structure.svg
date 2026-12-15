@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760"><rect width="100%" height="100%" fill="white"/>
+<text x="550.0" y="32" font-family="Arial" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Структурная схема программного продукта</text>
+<rect x="320" y="90" width="460" height="70" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="550.0" y="125.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Браузер: HTML, CSS, формы</text>
+<rect x="320" y="250" width="460" height="85" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="550.0" y="278.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">web.py · Flask</text>
+<text x="550.0" y="306.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Маршруты, сессия, CSRF</text>
+<rect x="320" y="425" width="460" height="85" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="550.0" y="453.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">service.py · TestService</text>
+<text x="550.0" y="481.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Сценарии предметной области</text>
+<rect x="50" y="625" width="450" height="85" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="275.0" y="653.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">core.py</text>
+<text x="275.0" y="681.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Generator, TaskTemplate, Grader</text>
+<rect x="600" y="625" width="450" height="85" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="825.0" y="653.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">storage.py</text>
+<text x="825.0" y="681.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">SQLiteRepository → SQLite</text>
+<polyline points="530,160 530,250" fill="none" stroke="black" stroke-width="2" />
+<polygon points="530,250 537.0,239.0 523.0,239.0" fill="black" stroke="black" stroke-width="2"/>
+<polyline points="570,250 570,160" fill="none" stroke="black" stroke-width="2" />
+<polygon points="570,160 563.0,171.0 577.0,171.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="770" y="205" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">HTTP / HTML</text>
+<polyline points="550,335 550,425" fill="none" stroke="black" stroke-width="2" />
+<polygon points="550,425 557.0,414.0 543.0,414.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="740" y="380" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Вызов сценария</text>
+<polyline points="430,510 430,560 275,560 275,625" fill="none" stroke="black" stroke-width="2" />
+<polygon points="275,625 282.0,614.0 268.0,614.0" fill="black" stroke="black" stroke-width="2"/>
+<polyline points="670,510 670,560 825,560 825,625" fill="none" stroke="black" stroke-width="2" />
+<polygon points="825,625 832.0,614.0 818.0,614.0" fill="black" stroke="black" stroke-width="2"/>
+</svg>

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920"><rect width="100%" height="100%" fill="white"/>
+<text x="600.0" y="32" font-family="Arial" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle">DFD · Первый уровень</text>
+<rect x="15" y="65" width="1170" height="835" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<polyline points="15,855 1185,855" fill="none" stroke="black" stroke-width="2" />
+<text x="35" y="878" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">Узел: 1</text>
+<text x="960" y="878" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Конструктор тестов ОГЭ</text>
+<rect x="40" y="95" width="230" height="65" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="155.0" y="127.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Преподаватель</text>
+<rect x="930" y="95" width="230" height="65" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="1045.0" y="127.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Ученик</text>
+<rect x="40" y="260" width="230" height="110" rx="12" fill="white" stroke="black" stroke-width="2"/>
+<polyline points="40,294 270,294" fill="none" stroke="black" stroke-width="2" />
+<text x="155.0" y="277" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">1.0</text>
+<text x="155.0" y="318.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Вести учётные</text>
+<text x="155.0" y="346.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">записи</text>
+<rect x="430" y="260" width="270" height="110" rx="12" fill="white" stroke="black" stroke-width="2"/>
+<polyline points="430,294 700,294" fill="none" stroke="black" stroke-width="2" />
+<text x="565.0" y="277" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">2.0</text>
+<text x="565.0" y="318.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Генерировать</text>
+<text x="565.0" y="346.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">вариант</text>
+<rect x="870" y="260" width="290" height="110" rx="12" fill="white" stroke="black" stroke-width="2"/>
+<polyline points="870,294 1160,294" fill="none" stroke="black" stroke-width="2" />
+<text x="1015.0" y="277" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">3.0</text>
+<text x="1015.0" y="318.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Начать</text>
+<text x="1015.0" y="346.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">попытку</text>
+<rect x="870" y="560" width="290" height="110" rx="12" fill="white" stroke="black" stroke-width="2"/>
+<polyline points="870,594 1160,594" fill="none" stroke="black" stroke-width="2" />
+<text x="1015.0" y="577" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">4.0</text>
+<text x="1015.0" y="618.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Оценить</text>
+<text x="1015.0" y="646.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">и завершить</text>
+<rect x="40" y="560" width="230" height="110" rx="12" fill="white" stroke="black" stroke-width="2"/>
+<polyline points="40,594 270,594" fill="none" stroke="black" stroke-width="2" />
+<text x="155.0" y="577" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">5.0</text>
+<text x="155.0" y="618.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Показать</text>
+<text x="155.0" y="646.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">результаты</text>
+<polyline points="270,425 40,425 40,483 270,483" fill="none" stroke="black" stroke-width="2" />
+<polyline points="85,425 85,483" fill="none" stroke="black" stroke-width="2" />
+<text x="62" y="454" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">D1</text>
+<text x="177.5" y="454" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Преподаватели</text>
+<polyline points="700,425 420,425 420,483 700,483" fill="none" stroke="black" stroke-width="2" />
+<polyline points="465,425 465,483" fill="none" stroke="black" stroke-width="2" />
+<text x="442" y="454" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">D2</text>
+<text x="582.5" y="454" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Тесты</text>
+<polyline points="700,735 420,735 420,793 700,793" fill="none" stroke="black" stroke-width="2" />
+<polyline points="465,735 465,793" fill="none" stroke="black" stroke-width="2" />
+<text x="442" y="764" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">D3</text>
+<text x="582.5" y="764" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Попытки</text>
+<polyline points="150,160 150,260" fill="none" stroke="black" stroke-width="2" />
+<polygon points="150,260 157.0,249.0 143.0,249.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="200" y="202" font-family="Arial" font-size="19" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Логин,</text>
+<text x="200" y="227" font-family="Arial" font-size="19" font-weight="normal" text-anchor="middle" dominant-baseline="middle">пароль</text>
+<polyline points="270,120 560,120 560,260" fill="none" stroke="black" stroke-width="2" />
+<polygon points="560,260 567.0,249.0 553.0,249.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="485" y="96" font-family="Arial" font-size="19" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Настройки теста</text>
+<polyline points="470,260 470,205 270,205 270,150" fill="none" stroke="black" stroke-width="2" />
+<polygon points="270,150 263.0,161.0 277.0,161.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="365" y="231" font-family="Arial" font-size="19" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Ссылка</text>
+<polyline points="70,260 70,210 40,210 40,145" fill="none" stroke="black" stroke-width="2" />
+<polygon points="40,145 33.0,156.0 47.0,156.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="70" y="184" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Вход</text>
+<polyline points="150,370 150,425" fill="none" stroke="black" stroke-width="2" />
+<polygon points="150,425 157.0,414.0 143.0,414.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="240" y="395" font-family="Arial" font-size="17" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Учётная запись</text>
+<polyline points="80,425 80,370" fill="none" stroke="black" stroke-width="2" />
+<polygon points="80,370 73.0,381.0 87.0,381.0" fill="black" stroke="black" stroke-width="2"/>
+<polyline points="270,315 430,315" fill="none" stroke="black" stroke-width="2" />
+<polygon points="430,315 419.0,308.0 419.0,322.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="350" y="286" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">ID владельца</text>
+<polyline points="560,370 560,425" fill="none" stroke="black" stroke-width="2" />
+<polygon points="560,425 567.0,414.0 553.0,414.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="665" y="396" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Снимок</text>
+<polyline points="700,454 790,454 790,310 870,310" fill="none" stroke="black" stroke-width="2" />
+<polygon points="870,310 859.0,303.0 859.0,317.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="785" y="482" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Тест</text>
+<polyline points="1015,160 1015,260" fill="none" stroke="black" stroke-width="2" />
+<polygon points="1015,260 1022.0,249.0 1008.0,249.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="1060" y="185" font-family="Arial" font-size="16" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Имя, темы,</text>
+<text x="1060" y="207" font-family="Arial" font-size="16" font-weight="normal" text-anchor="middle" dominant-baseline="middle">ссылка</text>
+<polyline points="1100,260 1100,235 1160,235 1160,160" fill="none" stroke="black" stroke-width="2" />
+<polygon points="1160,160 1153.0,171.0 1167.0,171.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="1100" y="247" font-family="Arial" font-size="17" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Задания</text>
+<polyline points="930,125 820,125 820,600 870,600" fill="none" stroke="black" stroke-width="2" />
+<polygon points="870,600 859.0,593.0 859.0,607.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="780" y="525" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Ответы</text>
+<polyline points="1160,610 1180,610 1180,130 1160,130" fill="none" stroke="black" stroke-width="2" />
+<polygon points="1160,130 1171.0,137.0 1171.0,123.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="1085" y="715" font-family="Arial" font-size="19" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Оценка и разбор</text>
+<polyline points="970,370 970,410 1170,410 1170,755 700,755" fill="none" stroke="black" stroke-width="2" />
+<polygon points="700,755 711.0,762.0 711.0,748.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="870" y="787" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Новая попытка</text>
+<polyline points="870,640 730,640 730,775 700,775" fill="none" stroke="black" stroke-width="2" />
+<polygon points="700,775 711.0,782.0 711.0,768.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="802" y="673" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Результат</text>
+<polyline points="650,735 650,610 870,610" fill="none" stroke="black" stroke-width="2" />
+<polygon points="870,610 859.0,603.0 859.0,617.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="727" y="584" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Снимок</text>
+<polyline points="420,765 155,765 155,670" fill="none" stroke="black" stroke-width="2" />
+<polygon points="155,670 148.0,681.0 162.0,681.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="290" y="742" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Результаты</text>
+<polyline points="95,560 95,510 25,510 25,120 40,120" fill="none" stroke="black" stroke-width="2" />
+<polygon points="40,120 29.0,113.0 29.0,127.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="173" y="530" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Сводка</text>
+<polyline points="220,160 285,160 285,595 270,595" fill="none" stroke="black" stroke-width="2" />
+<polygon points="270,595 281.0,602.0 281.0,588.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="330" y="505" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Запрос</text>
+<polyline points="420,454 365,454 365,640 270,640" fill="none" stroke="black" stroke-width="2" />
+<polygon points="270,640 281.0,647.0 281.0,633.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="367" y="686" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Владелец теста</text>
+<polyline points="930,145 730,145 730,190 650,190 650,260" fill="none" stroke="black" stroke-width="2" />
+<polygon points="650,260 657.0,249.0 643.0,249.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="640" y="165" font-family="Arial" font-size="17" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Прототип, seed</text>
+<polyline points="700,285 755,285 755,205 965,205 965,160" fill="none" stroke="black" stroke-width="2" />
+<polygon points="965,160 958.0,171.0 972.0,171.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="860" y="230" font-family="Arial" font-size="17" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Пример и эталон</text>
+</svg>

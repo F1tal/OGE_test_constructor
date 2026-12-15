@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760"><rect width="100%" height="100%" fill="white"/>
+<text x="550.0" y="32" font-family="Arial" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle">UML · Состояния попытки</text>
+<ellipse cx="82.5" cy="327.5" rx="12.5" ry="12.5" fill="black" stroke="black" stroke-width="2"/>
+<rect x="170" y="280" width="300" height="110" rx="18" fill="#f4f4f4" stroke="black" stroke-width="2"/>
+<text x="320.0" y="321.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">in_progress</text>
+<text x="320.0" y="349.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Решение заданий</text>
+<rect x="670" y="280" width="300" height="110" rx="18" fill="#f4f4f4" stroke="black" stroke-width="2"/>
+<text x="820.0" y="321.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">submitted</text>
+<text x="820.0" y="349.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Ответы зафиксированы</text>
+<polyline points="95,327 170,327" fill="none" stroke="black" stroke-width="2" />
+<polygon points="170,327 159.0,320.0 159.0,334.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="95" y="235" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">/ создать</text>
+<text x="95" y="259" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">попытку</text>
+<polyline points="470,335 670,335" fill="none" stroke="black" stroke-width="2" />
+<polygon points="670,335 659.0,328.0 659.0,342.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="570" y="230" font-family="Arial" font-size="19" font-weight="normal" text-anchor="middle" dominant-baseline="middle">submit [данные допустимы]</text>
+<text x="570" y="255" font-family="Arial" font-size="19" font-weight="normal" text-anchor="middle" dominant-baseline="middle">/ grade; UPDATE</text>
+<polyline points="250,280 250,150 395,150 395,280" fill="none" stroke="black" stroke-width="2" />
+<polygon points="395,280 402.0,269.0 388.0,269.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="330" y="105" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">GET / показать задания</text>
+<polyline points="745,390 745,515 905,515 905,390" fill="none" stroke="black" stroke-width="2" />
+<polygon points="905,390 898.0,401.0 912.0,401.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="820" y="560" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">повторный submit</text>
+<text x="820" y="586" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">/ вернуть сохранённый результат</text>
+<polyline points="170,360 110,360 110,510 350,510 350,390" fill="none" stroke="black" stroke-width="2" />
+<polygon points="350,390 343.0,401.0 357.0,401.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="290" y="565" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">ошибка запроса</text>
+<text x="290" y="591" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">/ состояние не меняется</text>
+<text x="550" y="690" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Состояние submitted терминально для изменения ответов.</text>
+<text x="550" y="717" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Удаление и истечение времени в MVP не реализованы.</text>
+</svg>

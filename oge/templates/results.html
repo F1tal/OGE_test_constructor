@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+{% block content %}
+  <div class="eyebrow">ТЕСТ ПРЕПОДАВАТЕЛЯ
+  </div>
+  <h1>{{ test.title }}</h1>
+  <section class="panel">
+    <h2>Ссылка для учеников</h2>
+    <label>Адрес теста
+      <input id="share-link" readonly value="{{ url_for('join', token=test.id, _external=True) }}">
+    </label>
+    <p>
+      <a href="{{ url_for('join', token=test.id) }}">Открыть страницу теста →</a>
+    </p>
+    <p class="muted">На этом компьютере ссылка работает при запущенном приложении. Для другого устройства нужен доступ к тому же серверу; localhost на другом компьютере не подойдёт.</p>
+    <p>Заданий: {{ test.tasks|length }} · Seed: {{ test.config.seed }}</p>
+  </section>
+  {% if summary %}
+    <section class="panel breakdown">
+      <h2>Результаты по заданиям</h2>
+      <p>Каждая завершённая попытка учитывается отдельно.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Задание</th>
+            <th>Верно</th>
+            <th>Ошибка</th>
+            <th>Пропуск</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in summary %}
+            <tr>
+              <th scope="row">{{ loop.index }}. {{ row.text }}</th>
+              <td>{{ row.correct }}</td>
+              <td>{{ row.wrong }}</td>
+              <td>{{ row.skipped }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </section>
+  {% endif %}
+  <h2>Завершённые попытки · {{ results|length }}</h2>
+  <p class="muted">Для новых результатов обновите страницу. Повторное прохождение создаёт отдельную попытку.</p>
+  {% if results %}
+    <div class="stack">
+      {% for result in results %}
+        <article class="card">
+          <div class="heading-row">
+            <h3>{{ result.name }}</h3>
+            <span class="badge">{{ result.result.score }} / {{ result.result.total }}</span>
+          </div>
+          <p class="muted">{{ result.submitted_at }} UTC</p>
+          <details>
+            <summary>Ответы ученика</summary>
+            <ol>
+              {% for task in result.tasks %}
+                <li>
+                  <p>{{ task.text }}</p>
+                  <p>Ответ: {{ result.result.answers[loop.index0] or 'не указан' }} · Эталон: {{ task.answer }} · {{ 'верно' if result.result.checks[loop.index0] else 'ошибка' }}</p>
+                </li>
+              {% endfor %}
+            </ol>
+          </details>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="card">Пока никто не завершил тест. Отправьте ученикам ссылку выше.
+    </div>
+  {% endif %}
+{% endblock %}

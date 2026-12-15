@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760"><rect width="100%" height="100%" fill="white"/>
+<text x="550.0" y="32" font-family="Arial" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle">DFD · Контекст системы</text>
+<rect x="15" y="65" width="1070" height="675" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<polyline points="15,695 1085,695" fill="none" stroke="black" stroke-width="2" />
+<text x="35" y="718" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">Узел: 0</text>
+<text x="860" y="718" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Конструктор тестов ОГЭ</text>
+<rect x="55" y="260" width="190" height="85" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="150.0" y="302.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Ученик</text>
+<rect x="855" y="260" width="190" height="85" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="950.0" y="302.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Преподаватель</text>
+<rect x="385" y="240" width="330" height="150" rx="12" fill="white" stroke="black" stroke-width="2"/>
+<polyline points="385,274 715,274" fill="none" stroke="black" stroke-width="2" />
+<text x="550.0" y="257" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">0</text>
+<text x="550.0" y="318.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Подготовка и проведение</text>
+<text x="550.0" y="346.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">тренировочных тестов</text>
+<polyline points="245,280 385,280" fill="none" stroke="black" stroke-width="2" />
+<polygon points="385,280 374.0,273.0 374.0,287.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="310" y="207" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Настройки,</text>
+<text x="310" y="233" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">имя, ответы</text>
+<polyline points="385,360 290,360 290,400 150,400 150,345" fill="none" stroke="black" stroke-width="2" />
+<polygon points="150,345 143.0,356.0 157.0,356.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="240" y="440" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Задания, оценка,</text>
+<text x="240" y="466" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">объяснения</text>
+<polyline points="855,280 715,280" fill="none" stroke="black" stroke-width="2" />
+<polygon points="715,280 726.0,287.0 726.0,273.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="785" y="175" font-family="Arial" font-size="19" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Учётные данные,</text>
+<text x="785" y="200" font-family="Arial" font-size="19" font-weight="normal" text-anchor="middle" dominant-baseline="middle">настройки теста,</text>
+<text x="785" y="225" font-family="Arial" font-size="19" font-weight="normal" text-anchor="middle" dominant-baseline="middle">запрос результатов</text>
+<polyline points="715,360 800,360 800,400 950,400 950,345" fill="none" stroke="black" stroke-width="2" />
+<polygon points="950,345 943.0,356.0 957.0,356.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="845" y="450" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Ссылка, результаты,</text>
+<text x="845" y="476" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">подтверждение входа</text>
+<text x="550" y="575" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Внешние сущности обмениваются только данными.</text>
+<text x="550" y="603" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Хранилища раскрываются на первом уровне.</text>
+</svg>

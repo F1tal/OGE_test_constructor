@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760"><rect width="100%" height="100%" fill="white"/>
+<text x="550.0" y="32" font-family="Arial" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Функциональная схема</text>
+<rect x="50" y="110" width="290" height="95" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="195.0" y="143.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Самостоятельная</text>
+<text x="195.0" y="171.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">тренировка</text>
+<rect x="410" y="110" width="290" height="95" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="555.0" y="157.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Тест преподавателя</text>
+<rect x="770" y="110" width="280" height="95" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="910.0" y="157.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Песочница</text>
+<rect x="50" y="290" width="290" height="95" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="195.0" y="323.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Выбор тем,</text>
+<text x="195.0" y="351.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">количества и seed</text>
+<rect x="410" y="290" width="290" height="95" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="555.0" y="323.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Вход → создание</text>
+<text x="555.0" y="351.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">теста и ссылки</text>
+<rect x="770" y="290" width="280" height="95" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="910.0" y="323.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Прототип + seed</text>
+<text x="910.0" y="351.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">→ параметры</text>
+<rect x="200" y="480" width="500" height="90" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="450.0" y="525.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Начало попытки → ответы → оценка</text>
+<rect x="200" y="650" width="500" height="70" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="450.0" y="685.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Разбор ученику; результаты владельцу</text>
+<rect x="770" y="480" width="280" height="90" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="910.0" y="511.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Условие и эталон</text>
+<text x="910.0" y="539.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">без сохранения</text>
+<polyline points="195,205 195,290" fill="none" stroke="black" stroke-width="2" />
+<polygon points="195,290 202.0,279.0 188.0,279.0" fill="black" stroke="black" stroke-width="2"/>
+<polyline points="555,205 555,290" fill="none" stroke="black" stroke-width="2" />
+<polygon points="555,290 562.0,279.0 548.0,279.0" fill="black" stroke="black" stroke-width="2"/>
+<polyline points="910,205 910,290" fill="none" stroke="black" stroke-width="2" />
+<polygon points="910,290 917.0,279.0 903.0,279.0" fill="black" stroke="black" stroke-width="2"/>
+<polyline points="195,385 195,435 350,435 350,480" fill="none" stroke="black" stroke-width="2" />
+<polygon points="350,480 357.0,469.0 343.0,469.0" fill="black" stroke="black" stroke-width="2"/>
+<polyline points="555,385 555,480" fill="none" stroke="black" stroke-width="2" />
+<polygon points="555,480 562.0,469.0 548.0,469.0" fill="black" stroke="black" stroke-width="2"/>
+<polyline points="910,385 910,480" fill="none" stroke="black" stroke-width="2" />
+<polygon points="910,480 917.0,469.0 903.0,469.0" fill="black" stroke="black" stroke-width="2"/>
+<polyline points="450,570 450,650" fill="none" stroke="black" stroke-width="2" />
+<polygon points="450,650 457.0,639.0 443.0,639.0" fill="black" stroke="black" stroke-width="2"/>
+</svg>

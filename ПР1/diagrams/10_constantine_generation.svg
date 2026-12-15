@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760"><rect width="100%" height="100%" fill="white"/>
+<text x="550.0" y="32" font-family="Arial" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Карта Константайна · Генерация</text>
+<rect x="365" y="110" width="370" height="90" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="550.0" y="155.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Generator.build</text>
+<rect x="35" y="390" width="300" height="115" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="185.0" y="434.5" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">validate_seed</text>
+<text x="185.0" y="460.5" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Проверить seed</text>
+<polyline points="550,200 550,285 185,285 185,390" fill="none" stroke="black" stroke-width="2" />
+<polyline points="210,315 210,380" fill="none" stroke="black" stroke-width="2" />
+<polygon points="210,380 217.0,369.0 203.0,369.0" fill="black" stroke="black" stroke-width="2"/>
+<ellipse cx="210.0" cy="311.0" rx="6.0" ry="6.0" fill="white" stroke="black" stroke-width="2"/>
+<text x="185" y="550" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">seed</text>
+<rect x="400" y="390" width="300" height="115" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="550.0" y="434.5" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">TaskTemplate.generate</text>
+<text x="550.0" y="460.5" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Создать задачу</text>
+<polyline points="550,200 550,285 550,285 550,390" fill="none" stroke="black" stroke-width="2" />
+<polyline points="575,315 575,380" fill="none" stroke="black" stroke-width="2" />
+<polygon points="575,380 582.0,369.0 568.0,369.0" fill="black" stroke="black" stroke-width="2"/>
+<ellipse cx="575.0" cy="311.0" rx="6.0" ry="6.0" fill="white" stroke="black" stroke-width="2"/>
+<text x="550" y="550" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">variant, rng</text>
+<rect x="765" y="390" width="300" height="115" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="915.0" y="434.5" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Task.to_dict</text>
+<text x="915.0" y="460.5" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Получить снимок</text>
+<polyline points="550,200 550,285 915,285 915,390" fill="none" stroke="black" stroke-width="2" />
+<polyline points="940,315 940,380" fill="none" stroke="black" stroke-width="2" />
+<polygon points="940,380 947.0,369.0 933.0,369.0" fill="black" stroke="black" stroke-width="2"/>
+<ellipse cx="940.0" cy="311.0" rx="6.0" ry="6.0" fill="white" stroke="black" stroke-width="2"/>
+<text x="915" y="550" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Task → dict</text>
+<polyline points="530.0,285.0 531.7538034183689,277.1684284667969 536.985205610741,269.4708572938487 545.6046958351862,262.0389940580946 557.4647922241901,255.0 572.3625652402968,248.47431425947676 590.0431098567578,242.57359312880715 610.2039070532122,237.3987995825259 632.5,233.03847577293368 656.5498963651567,229.5672280493228 681.9420957539833,227.0444504226559 708.2421305948894,225.5133083175714 735.0,225.0 761.7578694051106,225.5133083175714 788.0579042460167,227.0444504226559 813.4501036348433,229.56722804932278 837.5,233.03847577293368 859.7960929467878,237.3987995825259 879.9568901432423,242.57359312880715 897.6374347597032,248.47431425947676 912.5352077758099,255.0 924.3953041648138,262.0389940580946 933.014794389259,269.4708572938487 938.2461965816311,277.1684284667969 940.0,285.0" fill="none" stroke="black" stroke-width="2" />
+<polygon points="940.0,285.0 944.42701054602,272.7361679061792 930.7653800992061,275.795555677399" fill="black" stroke="black" stroke-width="2"/>
+<text x="870" y="195" font-family="Arial" font-size="19" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Повтор для n заданий</text>
+<text x="550" y="650" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Циклически: выбрать прототип → вызвать generate → получить dict.</text>
+<text x="550" y="677" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">○ Данные передаются по стрелке; линии сверху задают вызовы.</text>
+</svg>

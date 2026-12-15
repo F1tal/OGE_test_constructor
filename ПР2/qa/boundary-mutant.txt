@@ -1,0 +1,37 @@
+....F....                                                                [100%]
+================================== FAILURES ===================================
+________________________ test_count_black_box[10-True] ________________________
+
+count = 10, valid = True
+
+    @pytest.mark.parametrize("count,valid", [(0, False), (1, True), (2, True),
+                                             (9, True), (10, True), (11, False),
+                                             (-1, False), (True, False), ("2", False)])
+    def test_count_black_box(count, valid):
+        generate = lambda: Generator().build(["logic"], count, 42)
+        if valid:
+>           assert len(generate()) == count
+                       ^^^^^^^^^^
+
+tests\test_pr2.py:25: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_pr2.py:23: in <lambda>
+    generate = lambda: Generator().build(["logic"], count, 42)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <oge.core.Generator object at 0x0000027F36042B10>, topics = ['logic']
+count = 10, seed = 42
+
+    def build(self, topics, count, seed):
+        self.validate_seed(seed)
+        if not topics or len(set(topics)) != len(topics) or any(t not in self._by_topic for t in topics):
+            raise DomainError('Выберите от одной до трёх различных тем.')
+        if type(count) is not int or not 1 <= count < 10:
+>           raise DomainError('Количество заданий на тему: от 1 до 10.')
+E           oge.core.DomainError: Количество заданий на тему: от 1 до 10.
+
+oge\core.py:120: DomainError
+=========================== short test summary info ===========================
+FAILED tests/test_pr2.py::test_count_black_box[10-True] - oge.core.DomainErro...
+1 failed, 8 passed, 17 deselected in 0.09s

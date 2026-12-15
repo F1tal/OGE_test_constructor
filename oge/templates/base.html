@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+      {% block title %}Конструктор ОГЭ
+      {% endblock %}
+    </title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="{{ url_for('index') }}">
+        <span class="logo">01</span> Конструктор ОГЭ
+      </a>
+      <nav aria-label="Главное меню">
+        <a href="{{ url_for('practice') }}">Тренировка</a>
+        <a href="{{ url_for('sandbox') }}">Песочница</a>
+        <a href="{{ url_for('dashboard') }}">Преподавателю</a>
+        {% if teacher %}
+          <form class="inline" method="post" action="{{ url_for('logout') }}">
+            <input type="hidden" name="csrf" value="{{ csrf }}">
+            <button class="link">Выйти</button>
+          </form>
+        {% endif %}
+      </nav>
+    </header>
+    <main>
+      {% for message in get_flashed_messages() %}
+        <div class="notice" role="status">{{ message }}
+        </div>
+      {% endfor %}
+      {% block content %}
+      {% endblock %}
+    </main>
+    <footer>
+      <span>Информатика · ОГЭ</span>
+      <span>Тематические тренировки</span>
+    </footer>
+    {% block script %}
+    {% endblock %}
+  </body>
+</html>

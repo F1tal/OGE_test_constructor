@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760"><rect width="100%" height="100%" fill="white"/>
+<text x="550.0" y="32" font-family="Arial" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle">IDEF0 · Контекстная функция</text>
+<rect x="15" y="65" width="1070" height="675" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<polyline points="15,695 1085,695" fill="none" stroke="black" stroke-width="2" />
+<text x="35" y="718" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">Узел: A-0</text>
+<text x="860" y="718" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Конструктор тестов ОГЭ</text>
+<rect x="345" y="260" width="410" height="185" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="550.0" y="338.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Организовать подготовку</text>
+<text x="550.0" y="366.5" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">и проверку знаний</text>
+<text x="725" y="420" font-family="Arial" font-size="20" font-weight="normal" text-anchor="middle" dominant-baseline="middle">0</text>
+<polyline points="35,310 345,310" fill="none" stroke="black" stroke-width="2" />
+<polygon points="345,310 334.0,303.0 334.0,317.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="175" y="265" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Темы и параметры</text>
+<polyline points="35,395 345,395" fill="none" stroke="black" stroke-width="2" />
+<polygon points="345,395 334.0,388.0 334.0,402.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="175" y="370" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Имя и ответы</text>
+<polyline points="460,115 460,260" fill="none" stroke="black" stroke-width="2" />
+<polygon points="460,260 467.0,249.0 453.0,249.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="435" y="90" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Правила шаблонов</text>
+<polyline points="645,155 645,260" fill="none" stroke="black" stroke-width="2" />
+<polygon points="645,260 652.0,249.0 638.0,249.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="695" y="130" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Правила оценивания</text>
+<text x="695" y="157" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">и доступа</text>
+<polyline points="755,310 1065,310" fill="none" stroke="black" stroke-width="2" />
+<polygon points="1065,310 1054.0,303.0 1054.0,317.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="910" y="265" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Задания и ссылка</text>
+<polyline points="755,395 1065,395" fill="none" stroke="black" stroke-width="2" />
+<polygon points="1065,395 1054.0,388.0 1054.0,402.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="910" y="355" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Результаты</text>
+<text x="910" y="382" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">и объяснения</text>
+<polyline points="450,620 450,445" fill="none" stroke="black" stroke-width="2" />
+<polygon points="450,445 443.0,456.0 457.0,456.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="340" y="590" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Flask и ООП-ядро</text>
+<polyline points="650,620 650,445" fill="none" stroke="black" stroke-width="2" />
+<polygon points="650,445 643.0,456.0 657.0,456.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="755" y="590" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">SQLite и браузер</text>
+</svg>

@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block content %}
+  <div class="eyebrow">КАБИНЕТ · {{ teacher }}
+  </div>
+  <div class="heading-row">
+    <h1>Мои тесты</h1>
+    <a class="button" href="{{ url_for('create_test') }}">+ Создать тест</a>
+  </div>
+  {% if tests %}
+    <div class="stack">
+      {% for test in tests %}
+        <article class="card heading-row">
+          <div>
+            <h2>{{ test.title }}</h2>
+            <p class="muted">Создан {{ test.created_at }} UTC</p>
+          </div>
+          <a href="{{ url_for('results', token=test.id) }}">Ссылка и результаты →</a>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="panel">
+      <h2>Первый тест начинается здесь</h2>
+      <p>Выберите темы, создайте вариант и передайте ученикам ссылку.</p>
+    </div>
+  {% endif %}
+{% endblock %}

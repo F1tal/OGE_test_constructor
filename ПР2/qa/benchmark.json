@@ -1,0 +1,43 @@
+{
+  "python": "3.13.2",
+  "system": "Windows-10-10.0.19045-SP0",
+  "sqlite": "3.45.3",
+  "rows": 50000,
+  "submitted": 250,
+  "baseline": {
+    "median_us": 13055.9,
+    "series_us": [
+      13055.9,
+      13289.0,
+      12878.9,
+      12780.0,
+      13146.8,
+      12950.4,
+      13095.9
+    ],
+    "peak_python_bytes": 431574,
+    "sqlite_vm_steps": 255520,
+    "plan": [
+      "SEARCH attempts USING INDEX attempts_test (test_id=?)",
+      "USE TEMP B-TREE FOR ORDER BY"
+    ]
+  },
+  "optimized": {
+    "median_us": 3573.7,
+    "series_us": [
+      3528.4,
+      3573.7,
+      3614.1,
+      3599.1,
+      3540.3,
+      3598.2,
+      3543.7
+    ],
+    "peak_python_bytes": 431574,
+    "sqlite_vm_steps": 3267,
+    "plan": [
+      "SEARCH attempts USING INDEX attempts_completed_order (test_id=?)"
+    ]
+  },
+  "improvement_pct": 72.6
+}

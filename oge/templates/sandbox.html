@@ -1,0 +1,75 @@
+{% extends 'base.html' %}
+{% block content %}
+  <div class="eyebrow">ИНТЕРАКТИВНАЯ ПЕСОЧНИЦА
+  </div>
+  <h1>Загляните внутрь генератора</h1>
+  <p class="lead">Выберите прототип и seed. Посмотрите, как допустимые параметры превращаются в задачу и решение.</p>
+  <form method="post" class="panel">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <div class="grid two">
+      <label>Прототип задания
+        <select name="variant">
+          {% for topic in catalog %}
+            <optgroup label="{{ topic.title }}">
+              {% for id, title in topic.variants.items() %}
+                <option value="{{ id }}" {{ 'selected' if variant == id else '' }}>{{ title }}</option>
+              {% endfor %}
+            </optgroup>
+          {% endfor %}
+        </select>
+      </label>
+      <label>Seed
+        <input type="number" id="seed" name="seed" value="{{ seed }}" min="0" max="2147483647" required>
+      </label>
+    </div>
+    <div class="actions">
+      <button>Сгенерировать</button>
+      <button class="secondary" type="button" id="next-seed">Другой seed</button>
+    </div>
+  </form>
+  {% if task %}
+    <div class="pipeline">
+      <span>1 · Проверка выбора</span>
+      <span>→</span>
+      <span>2 · Параметры</span>
+      <span>→</span>
+      <span>3 · Условие и эталон</span>
+    </div>
+    <div class="grid two">
+      <section class="card">
+        <h2>Допустимые параметры</h2>
+        <dl>
+          {% for key, value in task.params.items() %}
+            <dt>{{ key }}</dt>
+            <dd>{{ value }}</dd>
+          {% endfor %}
+        </dl>
+        <p class="muted">Seed: {{ seed }} · {{ task.prototype }}</p>
+      </section>
+      <section class="card">
+        <h2>Полученное задание</h2>
+        <p>{{ task.text }}</p>
+        <details>
+          <summary>Показать ответ и объяснение</summary>
+          <p>
+            <strong>Ответ: {{ task.answer }}</strong>
+          </p>
+          <p>{{ task.explanation }}</p>
+        </details>
+      </section>
+    </div>
+  {% else %}
+    <section class="card">
+      <h2>Начните с любого seed</h2>
+      <p>Например, 42. Повторите генерацию с тем же seed, затем измените его и сравните параметры.</p>
+    </section>
+  {% endif %}
+  <section class="panel">
+    <h2>Границы генерации</h2>
+    <p>Текст: 20–200 символов и 8, 16 или 32 бита на символ. Алфавит: 2²–2⁸ символов. Числа: 8–255. Логика: нижняя граница 2–20, верхняя на 2–12 больше. Ограничения обеспечивают единственный правильный ответ.</p>
+  </section>
+{% endblock %}
+{% block script %}
+  <script>document.getElementById('next-seed').addEventListener('click',function(){const v=new Uint32Array(1);crypto.getRandomValues(v);document.getElementById('seed').value=v[0]%2147483648;this.form.requestSubmit();});
+  </script>
+{% endblock %}

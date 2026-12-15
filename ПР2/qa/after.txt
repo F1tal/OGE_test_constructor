@@ -1,0 +1,84 @@
+..............................................................           [100%]
+=================================== PASSES ====================================
+____________________________ test_local_http_smoke ____________________________
+------------------------------ Captured log call ------------------------------
+INFO     werkzeug:_internal.py:97 127.0.0.1 - - [09/Dec/2026 05:33:35] "GET / HTTP/1.1" 200 -
+INFO     werkzeug:_internal.py:97 127.0.0.1 - - [09/Dec/2026 05:33:35] "GET /sandbox HTTP/1.1" 200 -
+_____________________ test_storage_error_has_safe_message _____________________
+------------------------------ Captured log call ------------------------------
+ERROR    oge.web:web.py:172 SQLite operation failed
+Traceback (most recent call last):
+  File "D:\Учеба\СибГИУ\Корнева\ПР1\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "D:\Учеба\СибГИУ\Корнева\ПР1\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\Учеба\СибГИУ\Корнева\ПР1\ПР2\oge\web.py", line 140, in join
+    test = repo.get_test(token)
+  File "D:\Учеба\СибГИУ\Корнева\ПР1\ПР2\tests\test_web.py", line 105, in fail
+    raise sqlite3.OperationalError('private diagnostic')
+sqlite3.OperationalError: private diagnostic
+=========================== short test summary info ===========================
+PASSED tests/test_core.py::test_templates_and_oracles[text_bytes]
+PASSED tests/test_core.py::test_templates_and_oracles[alphabet_bits]
+PASSED tests/test_core.py::test_templates_and_oracles[binary_decimal]
+PASSED tests/test_core.py::test_templates_and_oracles[decimal_binary]
+PASSED tests/test_core.py::test_templates_and_oracles[interval_count]
+PASSED tests/test_core.py::test_templates_and_oracles[not_threshold]
+PASSED tests/test_core.py::test_balanced_variants_and_reproducibility
+PASSED tests/test_core.py::test_invalid_generation[topics0-1-0]
+PASSED tests/test_core.py::test_invalid_generation[topics1-1-0]
+PASSED tests/test_core.py::test_invalid_generation[topics2-1-0]
+PASSED tests/test_core.py::test_invalid_generation[topics3-0-0]
+PASSED tests/test_core.py::test_invalid_generation[topics4-11-0]
+PASSED tests/test_core.py::test_invalid_generation[topics5-1--1]
+PASSED tests/test_core.py::test_invalid_generation[topics6-1-2147483648]
+PASSED tests/test_core.py::test_invalid_generation[topics7-True-1]
+PASSED tests/test_core.py::test_unknown_prototype
+PASSED tests/test_core.py::test_grading_normalization_and_no_code_execution
+PASSED tests/test_core.py::test_strategy_extension_without_generator_changes
+PASSED tests/test_core.py::test_does_not_modify_global_random_state
+PASSED tests/test_pr2.py::test_seed_paths[True-False]
+PASSED tests/test_pr2.py::test_seed_paths[-1-False]
+PASSED tests/test_pr2.py::test_seed_paths[0-True]
+PASSED tests/test_pr2.py::test_seed_paths[1-True]
+PASSED tests/test_pr2.py::test_seed_paths[2147483646-True]
+PASSED tests/test_pr2.py::test_seed_paths[2147483647-True]
+PASSED tests/test_pr2.py::test_seed_paths[2147483648-False]
+PASSED tests/test_pr2.py::test_count_black_box[0-False]
+PASSED tests/test_pr2.py::test_count_black_box[1-True]
+PASSED tests/test_pr2.py::test_count_black_box[2-True]
+PASSED tests/test_pr2.py::test_count_black_box[9-True]
+PASSED tests/test_pr2.py::test_count_black_box[10-True]
+PASSED tests/test_pr2.py::test_count_black_box[11-False]
+PASSED tests/test_pr2.py::test_count_black_box[-1-False]
+PASSED tests/test_pr2.py::test_count_black_box[True-False]
+PASSED tests/test_pr2.py::test_count_black_box[2-False]
+PASSED tests/test_pr2.py::test_top_down_submit[None-False-False-DomainError-events0]
+PASSED tests/test_pr2.py::test_top_down_submit[submitted-False-False-None-events1]
+PASSED tests/test_pr2.py::test_top_down_submit[in_progress-False-False-None-events2]
+PASSED tests/test_pr2.py::test_top_down_submit[in_progress-True-False-DomainError-events3]
+PASSED tests/test_pr2.py::test_top_down_submit[in_progress-False-True-OSError-events4]
+PASSED tests/test_pr2.py::test_driver_grader
+PASSED tests/test_pr2.py::test_driver_repository
+PASSED tests/test_pr2.py::test_bottom_up_assembled
+PASSED tests/test_pr2.py::test_empty_test_id_is_rejected_before_storage
+PASSED tests/test_pr2.py::test_displayed_answer_and_checked_answer_are_identical
+PASSED tests/test_pr2.py::test_results_decision_table[None-T-302]
+PASSED tests/test_pr2.py::test_results_decision_table[None-absent-302]
+PASSED tests/test_pr2.py::test_results_decision_table[owner-absent-404]
+PASSED tests/test_pr2.py::test_results_decision_table[other-T-403]
+PASSED tests/test_pr2.py::test_results_decision_table[owner-T-200]
+PASSED tests/test_pr2.py::test_local_http_smoke
+PASSED tests/test_web.py::test_teacher_student_roundtrip_and_restart
+PASSED tests/test_web.py::test_authorization_csrf_and_result_isolation
+PASSED tests/test_web.py::test_practice_empty_answers_and_html_escaping
+PASSED tests/test_web.py::test_bad_form[data0]
+PASSED tests/test_web.py::test_bad_form[data1]
+PASSED tests/test_web.py::test_bad_form[data2]
+PASSED tests/test_web.py::test_bad_form[data3]
+PASSED tests/test_web.py::test_bad_form[data4]
+PASSED tests/test_web.py::test_sandbox_and_auth_validation
+PASSED tests/test_web.py::test_atomic_submission
+PASSED tests/test_web.py::test_storage_error_has_safe_message
+62 passed in 3.27s

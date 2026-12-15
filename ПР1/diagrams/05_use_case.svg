@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760"><rect width="100%" height="100%" fill="white"/>
+<text x="550.0" y="32" font-family="Arial" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle">UML · Варианты использования</text>
+<rect x="235" y="85" width="620" height="620" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="545" y="110" font-family="Arial" font-size="23" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Конструктор тестов</text>
+<ellipse cx="100.0" cy="263.0" rx="13.0" ry="13.0" fill="white" stroke="black" stroke-width="2"/>
+<polyline points="100,276 100,320" fill="none" stroke="black" stroke-width="2" />
+<polyline points="73,292 127,292" fill="none" stroke="black" stroke-width="2" />
+<polyline points="77,345 100,320 123,345" fill="none" stroke="black" stroke-width="2" />
+<text x="100" y="368" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Ученик</text>
+<ellipse cx="990.0" cy="263.0" rx="13.0" ry="13.0" fill="white" stroke="black" stroke-width="2"/>
+<polyline points="990,276 990,320" fill="none" stroke="black" stroke-width="2" />
+<polyline points="963,292 1017,292" fill="none" stroke="black" stroke-width="2" />
+<polyline points="967,345 990,320 1013,345" fill="none" stroke="black" stroke-width="2" />
+<text x="990" y="368" font-family="Arial" font-size="21" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Преподаватель</text>
+<ellipse cx="405.0" cy="200.0" rx="115.0" ry="45.0" fill="white" stroke="black" stroke-width="2"/>
+<text x="405.0" y="186.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Собрать</text>
+<text x="405.0" y="214.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">тренировку</text>
+<ellipse cx="405.0" cy="345.0" rx="115.0" ry="45.0" fill="white" stroke="black" stroke-width="2"/>
+<text x="405.0" y="331.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Пройти тест</text>
+<text x="405.0" y="359.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">по ссылке</text>
+<ellipse cx="405.0" cy="490.0" rx="115.0" ry="45.0" fill="white" stroke="black" stroke-width="2"/>
+<text x="405.0" y="476.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Изучить</text>
+<text x="405.0" y="504.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">разбор</text>
+<ellipse cx="680.0" cy="200.0" rx="130.0" ry="45.0" fill="white" stroke="black" stroke-width="2"/>
+<text x="680.0" y="186.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Создать тест</text>
+<text x="680.0" y="214.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">и ссылку</text>
+<ellipse cx="680.0" cy="345.0" rx="130.0" ry="45.0" fill="white" stroke="black" stroke-width="2"/>
+<text x="680.0" y="331.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Посмотреть</text>
+<text x="680.0" y="359.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">результаты</text>
+<ellipse cx="680.0" cy="490.0" rx="130.0" ry="45.0" fill="white" stroke="black" stroke-width="2"/>
+<text x="680.0" y="476.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Войти</text>
+<text x="680.0" y="504.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">в кабинет</text>
+<ellipse cx="550.0" cy="625.0" rx="150.0" ry="40.0" fill="white" stroke="black" stroke-width="2"/>
+<text x="550.0" y="625.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Исследовать генерацию</text>
+<polyline points="125,295 290,200" fill="none" stroke="black" stroke-width="2" />
+<polyline points="125,295 290,345" fill="none" stroke="black" stroke-width="2" />
+<polyline points="125,295 290,490" fill="none" stroke="black" stroke-width="2" />
+<polyline points="965,295 810,200" fill="none" stroke="black" stroke-width="2" />
+<polyline points="965,295 810,345" fill="none" stroke="black" stroke-width="2" />
+<polyline points="965,295 810,490" fill="none" stroke="black" stroke-width="2" />
+<polyline points="100,345 100,625 400,625" fill="none" stroke="black" stroke-width="2" />
+<polyline points="990,345 990,625 700,625" fill="none" stroke="black" stroke-width="2" />
+</svg>

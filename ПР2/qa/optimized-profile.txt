@@ -1,0 +1,26 @@
+         301551 function calls in 0.256 seconds
+
+   Ordered by: cumulative time
+   List reduced from 29 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       50    0.004    0.000    0.256    0.005 storage.py:86(results)
+    12500    0.032    0.000    0.141    0.000 storage.py:91(_decode)
+    25000    0.017    0.000    0.103    0.000 __init__.py:299(loads)
+       50    0.081    0.002    0.081    0.002 {method 'fetchall' of 'sqlite3.Cursor' objects}
+    25000    0.028    0.000    0.080    0.000 decoder.py:340(decode)
+    25000    0.024    0.000    0.024    0.000 decoder.py:351(raw_decode)
+      100    0.000    0.000    0.019    0.000 {built-in method builtins.next}
+      100    0.000    0.000    0.018    0.000 storage.py:34(connection)
+    50000    0.018    0.000    0.018    0.000 {method 'match' of 're.Pattern' objects}
+      100    0.012    0.000    0.012    0.000 {method 'execute' of 'sqlite3.Connection' objects}
+       50    0.000    0.000    0.010    0.000 contextlib.py:136(__enter__)
+       50    0.000    0.000    0.009    0.000 contextlib.py:145(__exit__)
+       50    0.009    0.000    0.009    0.000 {method 'close' of 'sqlite3.Connection' objects}
+       50    0.007    0.000    0.009    0.000 {built-in method _sqlite3.connect}
+    50000    0.006    0.000    0.006    0.000 {method 'end' of 're.Match' objects}
+    37500    0.006    0.000    0.006    0.000 {method 'get' of 'dict' objects}
+    25000    0.004    0.000    0.004    0.000 {method 'startswith' of 'str' objects}
+    25000    0.003    0.000    0.003    0.000 {built-in method builtins.len}
+
+

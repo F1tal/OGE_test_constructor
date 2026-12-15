@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760"><rect width="100%" height="100%" fill="white"/>
+<text x="550.0" y="32" font-family="Arial" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Причины и следствия · Доступ к результатам</text>
+<rect x="35" y="105" width="235" height="90" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="152.5" y="136.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">C1: действует</text>
+<text x="152.5" y="164.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">сессия</text>
+<rect x="300" y="105" width="235" height="90" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="417.5" y="136.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">C2: тест</text>
+<text x="417.5" y="164.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">существует</text>
+<rect x="565" y="105" width="235" height="90" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="682.5" y="136.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">C3: пользователь</text>
+<text x="682.5" y="164.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">владелец</text>
+<rect x="830" y="105" width="235" height="90" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="947.5" y="136.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">C4: тест другого</text>
+<text x="947.5" y="164.0" font-family="Arial" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="middle">преподавателя</text>
+<text x="550" y="237" font-family="Arial" font-size="19" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Идентификаторы причин повторены в логических выражениях.</text>
+<rect x="35" y="290" width="235" height="75" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="152.5" y="327.5" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">NOT(C1)</text>
+<rect x="35" y="460" width="235" height="75" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="152.5" y="497.5" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">302 · Вход</text>
+<polyline points="152.5,365 152.5,460" fill="none" stroke="black" stroke-width="2" />
+<polygon points="152.5,460 159.5,449.0 145.5,449.0" fill="black" stroke="black" stroke-width="2"/>
+<rect x="300" y="290" width="235" height="75" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="417.5" y="327.5" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">C1 AND NOT(C2)</text>
+<rect x="300" y="460" width="235" height="75" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="417.5" y="497.5" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">404 · Нет теста</text>
+<polyline points="417.5,365 417.5,460" fill="none" stroke="black" stroke-width="2" />
+<polygon points="417.5,460 424.5,449.0 410.5,449.0" fill="black" stroke="black" stroke-width="2"/>
+<rect x="565" y="290" width="235" height="75" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="682.5" y="327.5" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">C1 AND C2 AND C3</text>
+<rect x="565" y="460" width="235" height="75" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="682.5" y="497.5" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">200 · Результаты</text>
+<polyline points="682.5,365 682.5,460" fill="none" stroke="black" stroke-width="2" />
+<polygon points="682.5,460 689.5,449.0 675.5,449.0" fill="black" stroke="black" stroke-width="2"/>
+<rect x="830" y="290" width="235" height="75" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="947.5" y="327.5" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">C1 AND C2 AND C4</text>
+<rect x="830" y="460" width="235" height="75" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="947.5" y="497.5" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">403 · Нет доступа</text>
+<polyline points="947.5,365 947.5,460" fill="none" stroke="black" stroke-width="2" />
+<polygon points="947.5,460 954.5,449.0 940.5,449.0" fill="black" stroke="black" stroke-width="2"/>
+<text x="550" y="605" font-family="Arial" font-size="19" font-weight="normal" text-anchor="middle" dominant-baseline="middle">При C1 AND C2 действует C3 OR C4, но не оба одновременно.</text>
+<text x="550" y="643" font-family="Arial" font-size="19" font-weight="normal" text-anchor="middle" dominant-baseline="middle">Без сессии проверка ресурса маскируется. Ровно один HTTP-исход.</text>
+</svg>

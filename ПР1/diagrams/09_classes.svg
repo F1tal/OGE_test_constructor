@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1100" viewBox="0 0 1200 1100"><rect width="100%" height="100%" fill="white"/>
+<text x="600.0" y="32" font-family="Arial" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle">UML · Классы предметного ядра</text>
+<rect x="420" y="85" width="360" height="165" rx="0" fill="#fafafa" stroke="black" stroke-width="2"/>
+<text x="600.0" y="109" font-family="Arial" font-size="21" font-weight="bold" text-anchor="middle" dominant-baseline="middle">«abstract» TaskTemplate</text>
+<polyline points="420,133 780,133" fill="none" stroke="black" stroke-width="2" />
+<text x="432" y="157" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ topic; variants</text>
+<polyline points="420,185 780,185" fill="none" stroke="black" stroke-width="2" />
+<text x="432" y="207" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ generate(variant, rng): Task</text>
+<rect x="35" y="340" width="335" height="165" rx="0" fill="#fafafa" stroke="black" stroke-width="2"/>
+<text x="202.5" y="364" font-family="Arial" font-size="21" font-weight="bold" text-anchor="middle" dominant-baseline="middle">EncodingTemplate</text>
+<polyline points="35,388 370,388" fill="none" stroke="black" stroke-width="2" />
+<text x="47" y="412" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ variants: dict</text>
+<polyline points="35,440 370,440" fill="none" stroke="black" stroke-width="2" />
+<text x="47" y="462" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ generate(variant, rng)</text>
+<rect x="430" y="340" width="335" height="165" rx="0" fill="#fafafa" stroke="black" stroke-width="2"/>
+<text x="597.5" y="364" font-family="Arial" font-size="21" font-weight="bold" text-anchor="middle" dominant-baseline="middle">NumbersTemplate</text>
+<polyline points="430,388 765,388" fill="none" stroke="black" stroke-width="2" />
+<text x="442" y="412" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ variants: dict</text>
+<polyline points="430,440 765,440" fill="none" stroke="black" stroke-width="2" />
+<text x="442" y="462" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ generate(variant, rng)</text>
+<rect x="825" y="340" width="335" height="165" rx="0" fill="#fafafa" stroke="black" stroke-width="2"/>
+<text x="992.5" y="364" font-family="Arial" font-size="21" font-weight="bold" text-anchor="middle" dominant-baseline="middle">LogicTemplate</text>
+<polyline points="825,388 1160,388" fill="none" stroke="black" stroke-width="2" />
+<text x="837" y="412" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ variants: dict</text>
+<polyline points="825,440 1160,440" fill="none" stroke="black" stroke-width="2" />
+<text x="837" y="462" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ generate(variant, rng)</text>
+<polyline points="200,340 200,290 600,290 600,250" fill="none" stroke="black" stroke-width="2" />
+<polygon points="600,250 593.0,266.0 607.0,266.0" fill="white" stroke="black" stroke-width="2"/>
+<polyline points="600,340 600,290 600,290 600,250" fill="none" stroke="black" stroke-width="2" />
+<polygon points="600,250 593.0,266.0 607.0,266.0" fill="white" stroke="black" stroke-width="2"/>
+<polyline points="995,340 995,290 600,290 600,250" fill="none" stroke="black" stroke-width="2" />
+<polygon points="600,250 593.0,266.0 607.0,266.0" fill="white" stroke="black" stroke-width="2"/>
+<rect x="35" y="645" width="320" height="180" rx="0" fill="#fafafa" stroke="black" stroke-width="2"/>
+<text x="195.0" y="669" font-family="Arial" font-size="21" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Generator</text>
+<polyline points="35,693 355,693" fill="none" stroke="black" stroke-width="2" />
+<text x="47" y="717" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">- _templates: tuple</text>
+<polyline points="35,745 355,745" fill="none" stroke="black" stroke-width="2" />
+<text x="47" y="767" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ build(topics, count, seed)</text>
+<text x="47" y="791" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ preview(variant, seed)</text>
+<rect x="430" y="645" width="335" height="180" rx="0" fill="#fafafa" stroke="black" stroke-width="2"/>
+<text x="597.5" y="669" font-family="Arial" font-size="21" font-weight="bold" text-anchor="middle" dominant-baseline="middle">TestService</text>
+<polyline points="430,693 765,693" fill="none" stroke="black" stroke-width="2" />
+<text x="442" y="717" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">- repository; generator; grader</text>
+<polyline points="430,745 765,745" fill="none" stroke="black" stroke-width="2" />
+<text x="442" y="767" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ create_test(); start()</text>
+<text x="442" y="791" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ submit(token, answers)</text>
+<rect x="825" y="645" width="335" height="180" rx="0" fill="#fafafa" stroke="black" stroke-width="2"/>
+<text x="992.5" y="669" font-family="Arial" font-size="21" font-weight="bold" text-anchor="middle" dominant-baseline="middle">SQLiteRepository</text>
+<polyline points="825,693 1160,693" fill="none" stroke="black" stroke-width="2" />
+<text x="837" y="717" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">- _path: str</text>
+<polyline points="825,745 1160,745" fill="none" stroke="black" stroke-width="2" />
+<text x="837" y="767" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ save_test(); save_attempt()</text>
+<text x="837" y="791" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ submit(); results()</text>
+<polyline points="200,645 200,575 15,575 15,160 420,160" fill="none" stroke="black" stroke-width="2" />
+<polygon points="200,645 192,631 200,617 208,631" fill="black" stroke="black" stroke-width="2"/>
+<text x="220" y="600" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="380" y="140" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" dominant-baseline="middle">1..*</text>
+<polyline points="430,735 355,735" fill="none" stroke="black" stroke-width="2" />
+<polyline points="765,735 825,735" fill="none" stroke="black" stroke-width="2" />
+<rect x="35" y="900" width="320" height="165" rx="0" fill="#fafafa" stroke="black" stroke-width="2"/>
+<text x="195.0" y="924" font-family="Arial" font-size="21" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Task</text>
+<polyline points="35,948 355,948" fill="none" stroke="black" stroke-width="2" />
+<text x="47" y="972" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ text; answer; params</text>
+<polyline points="35,1000 355,1000" fill="none" stroke="black" stroke-width="2" />
+<text x="47" y="1022" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ to_dict(): dict</text>
+<rect x="825" y="900" width="335" height="165" rx="0" fill="#fafafa" stroke="black" stroke-width="2"/>
+<text x="992.5" y="924" font-family="Arial" font-size="21" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Grader</text>
+<polyline points="825,948 1160,948" fill="none" stroke="black" stroke-width="2" />
+<text x="837" y="972" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">Без состояния</text>
+<polyline points="825,1000 1160,1000" fill="none" stroke="black" stroke-width="2" />
+<text x="837" y="1022" font-family="Arial" font-size="18" font-weight="normal" text-anchor="start" dominant-baseline="middle">+ grade(tasks, answers)</text>
+<polyline points="600,825 600,960 825,960" fill="none" stroke="black" stroke-width="2" />
+<polyline points="200,825 200,900" fill="none" stroke="black" stroke-width="2" stroke-dasharray="8 5"/>
+<polygon points="200,900 207.0,889.0 193.0,889.0" fill="black" stroke="black" stroke-width="2"/>
+</svg>
