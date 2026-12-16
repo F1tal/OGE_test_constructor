@@ -9,9 +9,10 @@
     <section class="panel">
       <h2>01 · Темы</h2>
       <div class="choices">
+        {% set selected = request.args.get("topic") if mode == "practice" and request.args.get("topic") in catalog|map(attribute="id") else none %}
         {% for topic in catalog %}
           <label class="choice">
-            <input type="checkbox" name="topics" value="{{ topic.id }}" checked>
+            <input type="checkbox" name="topics" value="{{ topic.id }}" {% if not selected or topic.id == selected %}checked{% endif %}>
             <span>
               <strong>{{ topic.title }}</strong>
               <small>{{ topic.variants.values()|join(' / ') }}

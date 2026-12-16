@@ -1,21 +1,29 @@
 {% extends 'base.html' %}
 {% block content %}
-<h1>Подготовка к ОГЭ по информатике</h1>
-<p>Выберите темы и количество заданий. После сдачи появятся ответы и пояснения.</p>
-<div class="actions">
-  <a class="button" href="{{ url_for('practice') }}">Собрать тренировку</a>
-  <a class="button secondary" href="{{ url_for('sandbox') }}">Песочница</a>
-</div>
+  <section class="hero">
+    <div>
+      <h1>Подготовка к ОГЭ по информатике</h1>
+      <p>Выберите темы и решите задания. После проверки вы увидите баллы и разбор каждого ответа.</p>
+      <a class="button" href="{{ url_for('practice') }}">Собрать тренировку <span>→</span></a>
+    </div>
+    <img src="{{ url_for('static', filename='computer.svg') }}" alt="">
+  </section>
 
-<h2>Темы заданий</h2>
-<div class="grid">
-  {% for topic in catalog %}
-  <article class="card">
-    <h3>{{ topic.title }}</h3>
-    <p>{{ topic.variants.values() | join(', ') }}</p>
-  </article>
-  {% endfor %}
-</div>
-
-<p><a href="{{ url_for('dashboard') }}">Кабинет преподавателя</a></p>
+  <h2 class="topics-title">Тренировка по теме</h2>
+  <div class="topics">
+    {% for topic in catalog %}
+      <a class="topic {{ topic.id }}" href="{{ url_for('practice', topic=topic.id) }}">
+        <span class="symbol" aria-hidden="true">{{ {'encoding':'Aa', 'numbers':'01', 'logic':'∧∨'}.get(topic.id,'#') }}</span>
+        <strong>{{ topic.title }}</strong>
+        <span>{{ topic.variants.values() | join(' · ') }}</span>
+      </a>
+    {% endfor %}
+  </div>
+  <aside>
+    <div>
+      <h2>Песочница</h2>
+      <p>Измените параметры одного примера и сравните решения.</p>
+    </div>
+    <a class="button secondary" href="{{ url_for('sandbox') }}">Открыть песочницу →</a>
+  </aside>
 {% endblock %}

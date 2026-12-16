@@ -1,44 +1,47 @@
 <!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>
-      {% block title %}Конструктор ОГЭ
-      {% endblock %}
-    </title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-  </head>
-  <body>
-    <header>
-      <a class="brand" href="{{ url_for('index') }}">
-        <span class="logo">01</span> Конструктор ОГЭ
-      </a>
-      <nav aria-label="Главное меню">
-        <a href="{{ url_for('practice') }}">Тренировка</a>
-        <a href="{{ url_for('sandbox') }}">Песочница</a>
-        <a href="{{ url_for('dashboard') }}">Преподавателю</a>
-        {% if teacher %}
-          <form class="inline" method="post" action="{{ url_for('logout') }}">
-            <input type="hidden" name="csrf" value="{{ csrf }}">
-            <button class="link">Выйти</button>
-          </form>
-        {% endif %}
-      </nav>
-    </header>
-    <main>
-      {% for message in get_flashed_messages() %}
-        <div class="notice" role="status">{{ message }}
-        </div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Конструктор ОГЭ{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <a class="brand" href="{{ url_for('index') }}">
+      <span class="logo">&lt;/&gt;</span>Конструктор ОГЭ
+    </a>
+    <nav aria-label="Главное меню">
+      {% set section = 'dashboard' if request.endpoint in ['login','register','results','create_test'] else
+                       'practice' if request.endpoint in ['attempt','join'] else request.endpoint %}
+      {% for page, title, icon in [
+        ('index', 'Главная', 'M3 10 12 3 21 10V21H15V14H9V21H3Z'),
+        ('practice', 'Тренировка', 'M4 20 5 15 17 3 21 7 9 19Z M14 6 18 10'),
+        ('sandbox', 'Песочница', 'M8 3H16 M10 3V10L4 20Q4 21 6 21H18Q20 21 20 20L14 10V3 M8 14H16'),
+        ('dashboard', 'Преподавателю', 'M2 9 12 4 22 9 12 14Z M6 11V17Q12 21 18 17V11 M22 9V16')
+      ] %}
+        <a href="{{ url_for(page) }}" {% if section == page %}aria-current="page"{% endif %}>
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+            <path d="{{ icon }}"/>
+          </svg>{{ title }}
+        </a>
       {% endfor %}
-      {% block content %}
-      {% endblock %}
-    </main>
-    <footer>
-      <span>Информатика · ОГЭ</span>
-      <span>Тематические тренировки</span>
-    </footer>
-    {% block script %}
-    {% endblock %}
-  </body>
+    </nav>
+    {% if teacher %}
+      <form class="account" method="post" action="{{ url_for('logout') }}">
+        <input type="hidden" name="csrf" value="{{ csrf }}">
+        <span>{{ teacher }}</span>
+        <button class="link">Выйти</button>
+      </form>
+    {% endif %}
+  </header>
+  <main>
+    {% for message in get_flashed_messages() %}
+      <div class="notice" role="status">{{ message }}</div>
+    {% endfor %}
+    {% block content %}{% endblock %}
+  </main>
+  {% block script %}{% endblock %}
+</body>
 </html>
